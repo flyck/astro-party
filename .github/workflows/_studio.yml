@@ -21,6 +21,5 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version-file: .node-version
       - uses: jaid/action-npm-install@v1.2.1
-      - uses: withastro/action-studio@main

@@ -11,6 +11,10 @@ frontend actions can be implemented via the htmx abstraction, the templates come
 server, and the data is in a simple astro database which has a great integration with astro db and
 drizzle ORM.
 
+> [!NOTE]
+> Astro Studio, which hosted the remote database, was shut down. The app is no longer deployed and
+> the pipeline no longer pushes the database schema, but it still runs locally via `npm run dev`.
+
 ## Learnings
 
 ### Learning Htmx
