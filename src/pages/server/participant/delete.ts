@@ -40,7 +40,7 @@ export const POST: APIRoute = async ({ params, request }) => {
       return toastResponse(error);
     }
     return toastResponse(
-      new ToastError("error", "Something went wrong. :(", 500),
+      new ToastError("danger", "Something went wrong. :(", 500),
     );
   }
 };
