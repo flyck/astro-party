@@ -7,7 +7,10 @@ import { defineConfig } from "astro/config";
 export default defineConfig({
   integrations: [db()],
   output: "server",
-  adapter: netlify(),
+  adapter: netlify({
+    // no edge functions in this app, so skip the local deno emulation in dev
+    devFeatures: { edgeFunctions: false },
+  }),
   vite: {
     plugins: [tailwindcss()],
   },
