@@ -1,3 +1,5 @@
+@reference "./global.css";
+
 .toast {
   @apply w-full text-left text-sm p-2 border border-solid border-black border-b-2 border-t-2 rounded-lg shadow-md cursor-pointer;
 }

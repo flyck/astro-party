@@ -32,8 +32,8 @@ const validationResultId = name + Math.random().toString(16).slice(2);
       {title}: <div class="ml-2" id={validationResultId}></div>
     </div>
     { loading ?
-    <div class="mt-1"><Skeleton class="rounded-sm" /></div> :
-    <input aria-label={title} type={type || "text"} name={name} class="w-full text-sm dark:bg-gray-800 px-2 rounded-sm" {...rest}
+    <div class="mt-1"><Skeleton class="rounded-xs" /></div> :
+    <input aria-label={title} type={type || "text"} name={name} class="w-full text-sm dark:bg-gray-800 px-2 rounded-xs" {...rest}
       autofocus={autofocus || false}
       id={id}
       hx-trigger="keyup changed delay:0.8s, change delay:0.8s"

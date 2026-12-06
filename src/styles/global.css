@@ -1,6 +1,45 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss";
+
+/* thanks to: https://www.crocodile.dev/blog/css-transitions-with-tailwind-and-htmx 🙏 */
+@custom-variant htmx-settling {
+  &.htmx-settling,
+  .htmx-settling & {
+    @slot;
+  }
+}
+@custom-variant htmx-request {
+  &.htmx-request,
+  .htmx-request & {
+    @slot;
+  }
+}
+@custom-variant htmx-swapping {
+  &.htmx-swapping,
+  .htmx-swapping & {
+    @slot;
+  }
+}
+@custom-variant htmx-added {
+  &.htmx-added,
+  .htmx-added & {
+    @slot;
+  }
+}
+
+/* keep the tailwind v3 defaults which v4 changed */
+@layer base {
+  *,
+  ::after,
+  ::before,
+  ::backdrop,
+  ::file-selector-button {
+    border-color: var(--color-gray-200, currentcolor);
+  }
+
+  dialog {
+    margin: auto;
+  }
+}
 
 :root {
   --foreground-rgb: 0, 0, 0;
