@@ -1,4 +1,4 @@
-import type { ZodObject, ZodRawShape, ZodSchema } from "zod";
+import type { ZodObject, ZodRawShape } from "zod";
 import { ToastError } from "./toast";
 
 export function getPartyIdOrThrowToast(request: Request) {
@@ -50,7 +50,7 @@ export async function validateFormInput(
     console.info("Input correct: " + parsedInput.success);
 
     if (!parsedInput.success) {
-      error = parsedInput.error.errors[0].message;
+      error = parsedInput.error.issues[0].message;
     }
   } catch (err) {
     console.error("Unexpected error while validating: " + err);
