@@ -12,8 +12,9 @@ server, and the data is in a simple astro database which has a great integration
 drizzle ORM.
 
 > [!NOTE]
-> Astro Studio, which hosted the remote database, was shut down. The app is no longer deployed and
-> the pipeline no longer pushes the database schema, but it still runs locally via `npm run dev`.
+> Astro Studio, which hosted the remote database, was
+> [shut down](https://astro.build/blog/goodbye-astro-studio/). The app is no longer deployed and the
+> pipeline no longer pushes the database schema, but it still runs locally via `npm run dev`.
 
 ## Learnings
 
