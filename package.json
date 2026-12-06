@@ -10,7 +10,8 @@
     "build": "astro build",
     "preview": "astro preview",
     "astro": "astro",
-    "deploy": "astro build --remote && netlify deploy --prod"
+    "deploy": "astro build --remote && netlify deploy --prod",
+    "test:e2e": "playwright test"
   },
   "dependencies": {
     "@astrojs/db": "^0.21.3",
@@ -24,6 +25,7 @@
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
     "@biomejs/biome": "2.6.10",
+    "@playwright/test": "^1.65.2",
     "netlify-cli": "^27.23.0",
     "typescript": "^6.0.3"
   }
