@@ -4,14 +4,15 @@
   "version": "0.0.1",
   "scripts": {
     "dev": "astro dev",
-    "lint": "biome check src",
-    "lint:fix": "biome check --write src",
+    "lint": "biome check src e2e playwright.config.ts",
+    "lint:fix": "biome check --write src e2e playwright.config.ts",
     "start": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
     "astro": "astro",
     "deploy": "astro build --remote && netlify deploy --prod",
-    "test:e2e": "playwright test"
+    "test:e2e": "playwright test",
+    "check": "astro check"
   },
   "dependencies": {
     "@astrojs/db": "^0.21.3",
