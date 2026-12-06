@@ -23,3 +23,7 @@ jobs:
         with:
           node-version-file: .node-version
       - uses: jaid/action-npm-install@v1.2.1
+      - run: npm run lint
+      - run: npm run check
+      - run: npx playwright install --with-deps chromium
+      - run: npm run test:e2e
