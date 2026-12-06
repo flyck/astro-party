@@ -12,7 +12,8 @@ export default defineConfig({
   },
   projects: [{ name: "chromium", use: { ...devices["Desktop Chrome"] } }],
   webServer: {
-    command: `npm run dev -- --port ${port}`,
+    // --ignore-lock keeps astro in the foreground even when it detects a coding agent
+    command: `npm run dev -- --port ${port} --ignore-lock`,
     url: `http://localhost:${port}`,
     reuseExistingServer: true,
   },
