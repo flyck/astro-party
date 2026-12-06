@@ -1,4 +1,4 @@
-import { Participants, and, db, eq } from "astro:db";
+import { and, db, eq, Participants } from "astro:db";
 import type { APIRoute } from "astro";
 import * as z from "zod";
 import { ToastError, toastResponse } from "./../../../utils/toast";
@@ -8,12 +8,12 @@ import {
 } from "./../../../utils/utils";
 
 export const inputSchema = z.object({
-  id: z.string().transform((p) => parseInt(p)),
+  id: z.string().transform((p) => Number.parseInt(p, 10)),
   name: z.string().min(1, "cannot be empty").max(100),
   email: z.string().max(100),
 });
 
-export const POST: APIRoute = async ({ params, request }) => {
+export const POST: APIRoute = async ({ request }) => {
   try {
     const partyId = getPartyIdOrThrowToast(request);
     const parsedInput = await validateFormOrThrowToast(request, inputSchema);

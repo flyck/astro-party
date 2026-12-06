@@ -1,9 +1,9 @@
-import { Participants, Parties, Tasks, db, eq } from "astro:db";
+import { db, eq, Participants, Parties, Tasks } from "astro:db";
 import type { APIRoute } from "astro";
 import { ToastError, toastResponse } from "./../../../utils/toast";
 import { getPartyIdOrThrowToast } from "./../../../utils/utils";
 
-export const POST: APIRoute = async ({ params, request }) => {
+export const POST: APIRoute = async ({ request }) => {
   try {
     const id = getPartyIdOrThrowToast(request);
 

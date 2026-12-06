@@ -16,7 +16,6 @@
   @apply bg-red-100 text-red-900 border-red-700;
 }
 
-
 .animate-slide-in-from-bottom {
   animation: slide-in-from-bottom 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.96) both;
 }

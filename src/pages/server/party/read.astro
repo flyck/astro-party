@@ -1,13 +1,13 @@
 ---
-import { Parties, db, eq } from "astro:db";
 import type { Parties as Party } from "astro:db";
+import { db, eq, Parties } from "astro:db";
 import PartyDetails from "../../../components/content/partyDetails.astro";
 import { ToastError, toastResponse } from "../../../utils/toast";
 import { getPartyIdOrThrowToast } from "../../../utils/utils";
 
 const { request } = Astro;
 
-let party = undefined;
+let party: typeof Parties.$inferSelect | undefined;
 
 try {
   const id = getPartyIdOrThrowToast(request);

@@ -1,4 +1,4 @@
-import { Parties, db, eq } from "astro:db";
+import { db, eq, Parties } from "astro:db";
 import type { APIRoute } from "astro";
 import * as z from "zod";
 import { ToastError, toastResponse } from "./../../../utils/toast";
@@ -14,7 +14,7 @@ export const inputSchema = z.object({
   date: z.string().max(100, "too long"),
 });
 
-export const POST: APIRoute = async ({ params, request }) => {
+export const POST: APIRoute = async ({ request }) => {
   try {
     const id = getPartyIdOrThrowToast(request);
     const parsedInput = await validateFormOrThrowToast(request, inputSchema);
