@@ -1,12 +1,10 @@
-import db from '@astrojs/db';
-import { defineConfig } from 'astro/config';
-import tailwind from "@astrojs/tailwind";
-
+import db from "@astrojs/db";
 import netlify from "@astrojs/netlify";
+import { defineConfig } from "astro/config";
 
 // https://astro.build/config
 export default defineConfig({
-  integrations: [db(), tailwind()],
+  integrations: [db()],
   output: "server",
-  adapter: netlify()
+  adapter: netlify(),
 });
